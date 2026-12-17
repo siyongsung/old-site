@@ -1,7 +1,7 @@
 cv:
   name: Siyong Sung
   label: M.S. Student, Mechanical and Aerospace Engineering
-  email: syong.sung1@gmail.com
+  email: siyong.sung1@gmail.com
   location: New Brunswick, NJ
   image: ""
   summary: Controls-focused M.S. student developing wind-preview nonlinear MPC for gust rejection on multirotor UAVs, with the controller taken from simulation through PX4 software-in-the-loop to 47 indoor flights. Hands-on avionics background on F-16 aircraft (schematics, wiring, test equipment, technical documentation) and FAA A&P certified. Interested in flight control, GNC, and taking control algorithms from simulation to real hardware.
