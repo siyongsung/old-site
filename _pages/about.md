@@ -35,12 +35,8 @@ latest_posts:
   }
 </style>
 
-I am an M.S. student in Mechanical and Aerospace Engineering at Rutgers University, advised by Prof. Laurent Burlion. My research focuses on nonlinear model predictive control for multirotor UAVs, in particular on using wind preview information to reject gust disturbances. My thesis, *Wind Preview-Based Nonlinear Model Predictive Control for Gust Disturbance Rejection in Quadrotor UAVs* (defended December 2026), covers the controller design, simulation studies, and experimental flight tests.
+I am an M.S. student in Mechanical and Aerospace Engineering at Rutgers University (graduating January 2027), advised by Prof. Laurent Burlion. My research focuses on nonlinear model predictive control for multirotor UAVs, in particular on using wind preview information to reject gust disturbances. My thesis, *Wind Preview-Based Nonlinear Model Predictive Control for Gust Disturbance Rejection in Quadrotor UAVs* (defended December 2026), covers the controller design, simulation studies, and experimental flight tests.
 
-Before Rutgers, I earned a B.S. in Aviation Technologies (Avionics) from Southern Illinois University and an A.S. in Aviation Maintenance Technology from Orange Coast College. I also served as an avionics maintenance NCO in the Republic of Korea Air Force, working on F-16/KF-16 aircraft. I hold FAA Airframe and Powerplant (A&P), FCC GROL, and NCATT AET certifications.
+Before Rutgers, I earned a B.S. in Aviation Technologies (Avionics) from Southern Illinois University and an A.S. in Aviation Maintenance Technology from Orange Coast College. I also served as an avionics technician in the Republic of Korea Air Force, working on F-16/KF-16 aircraft. I hold FAA Airframe and Powerplant (A&P), FCC GROL, and NCATT AET certifications.
 
-What ties these together is the boundary between software and hardware. Years of hands-on avionics work — wiring, troubleshooting with schematics and test equipment, maintaining fighter aircraft — taught me how real systems behave and fail, and graduate work in control and software taught me how to design what runs on them. The part I care about most is the step that is often skipped: taking a controller that works in simulation and making it work on the actual vehicle — through system identification, hardware integration, and flight testing — so that results do not stop at a plot.
-
-**Research interests:** model predictive control, UAV flight control, disturbance rejection, sim-to-real transfer, flight testing.
-
-I expect to graduate in January 2027.
+What ties these together is the boundary between software and hardware. Years of hands-on avionics work, from wiring and troubleshooting to maintaining aircraft, taught me how real systems behave and fail. Graduate work in control and software taught me how to design the controllers and software that run on them. The part I care about the most is the step that is often skipped: taking a controller that works in simulation and making it work on the real vehicle.
